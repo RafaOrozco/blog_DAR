@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>One Piece Blog — Noticias</title>
+  <meta name="description" content="Noticias y novedades sobre One Piece — live-action, manga y videojuegos." />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="wrap" id="app">
+    <header class="cabcera_blog">
+      <div class="cabecera">
+        <div class="logo" aria-hidden="true" >
+			<img src="calavera.png" alt="Logo Sombrero de Paja" class="logo-img">
+        </div>
+        <div>
+          <h1 class="titulo">Noticias — One Piece</h1>
+          <p class="subtitulo">Actualidad del manga, anime, live-action y juegos</p>
+        </div>
+      </div>
+
+      <div class="cabecera_derecha">
+        <input id="busqueda" class="busqueda" type="busqueda" placeholder="Buscar noticias..." aria-label="Buscar noticias">
+        <button id="cambiar_tema" class="btn" title="Cambiar tema">Cambiar modo</button>
+      </div>
+    </header>
+    <main class="main" role="main">
+      <section class="feed" id="feed" aria-live="polite"></section>
+      <aside class="sidebar" aria-labelledby="about-title">
+        <div class="card">
+          <h2>Acerca de</h2>
+          <p>Blog temático con las últimas noticias sobre <strong>One Piece</strong>. Lee artículos, filtra por etiquetas y disfruta de la estética marinera.</p>
+          <div>
+            <strong>Etiquetas:</strong>
+            <div id="tags" class="tags"></div>
+          </div>
+        </div>
+        <div class="card ">
+          <button id="ver_todas" class="btn full">Ver todas</button>
+          <button id="limpiar_busqueda" class="btn full">Limpiar búsqueda</button>
+        </div>
+      </aside>
+    </main>
+  </div>
+<footer class="site-footer">
+  <div class="footer-content">
+    <p>🪝 &copy; 2025 One Piece Blog — Noticias, manga y videojuegos</p>
+    <p>Rafael Orozco Almario | Desarrollo de Aplicaciones en Red</p>
+  </div>
+</footer>
+  <script src="script.js"></script>
+</body>
+</html>
